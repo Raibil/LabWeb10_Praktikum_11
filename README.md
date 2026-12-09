@@ -193,37 +193,55 @@ hash (umumnya diawali `$2y$`), bukan password asli.
 
 > Struktur direktori
 
+|-------------------------------------------------------------------------------------------------------|
+
 <img width="940" height="270" alt="image" src="https://github.com/user-attachments/assets/7402a91a-5c65-4693-ba97-b420f341f045" />
 
 > Registrasi
+
+|-------------------------------------------------------------------------------------------------------|
 
 <img width="940" height="58" alt="image" src="https://github.com/user-attachments/assets/f71df608-ab14-40f1-a638-bb374a218ca7" />
 
 > Kolom password_hash di database
 
+|-------------------------------------------------------------------------------------------------------|
+
 <img width="651" height="359" alt="image" src="https://github.com/user-attachments/assets/3e61ea5d-1a3d-47e4-bdd8-b4378ea9487d" />
 
 > Login
 
+|-------------------------------------------------------------------------------------------------------|
+
 <img width="634" height="406" alt="image" src="https://github.com/user-attachments/assets/e15bd5ac-576d-43a9-baa3-ff8e35a78d48" />
 
-Dashboard setelah login
+> Dashboard setelah login
+
+|-------------------------------------------------------------------------------------------------------|
 
 <img width="681" height="399" alt="image" src="https://github.com/user-attachments/assets/35002c96-9b5b-438c-ab6b-4c065edc4d72" />
 
 > Logout
 
+|-------------------------------------------------------------------------------------------------------|
+
 <img width="704" height="306" alt="image" src="https://github.com/user-attachments/assets/753638d9-8620-4377-a3cc-a068efb3cb5f" />
 
 > Akses dashboard tanpa login dialihkan ke login
+
+|-------------------------------------------------------------------------------------------------------|
 
 <img width="659" height="101" alt="image" src="https://github.com/user-attachments/assets/ac7945a6-415c-491f-aea6-51437cbf4eee" />
 
 > Role user mengakses admin/kelola (403)
 
+|-------------------------------------------------------------------------------------------------------|
+
 <img width="665" height="422" alt="image" src="https://github.com/user-attachments/assets/64d3240e-c847-492e-9e15-49e3500d8c80" />
 
 > Role admin mengakses admin/kelola
+
+|-------------------------------------------------------------------------------------------------------|
 
 ## Troubleshooting Singkat
 
