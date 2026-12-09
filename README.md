@@ -189,41 +189,41 @@ hash (umumnya diawali `$2y$`), bukan password asli.
 
 ### Screenshot Hasil Pengujian
 
-![Struktur direktori](screenshots/struktur-folder.png)
+<img width="306" height="662" alt="image" src="https://github.com/user-attachments/assets/04e13bb2-6c5b-4a14-8ea1-5e54553b3a15" />
 
-> **[HASIL SCREENSHOT]** Struktur direktori - `screenshots/struktur-folder.png`
+> Struktur direktori
 
-![Registrasi](screenshots/registrasi.png)
+<img width="940" height="270" alt="image" src="https://github.com/user-attachments/assets/7402a91a-5c65-4693-ba97-b420f341f045" />
 
-> **[HASIL SCREENSHOT]** Registrasi berhasil - `screenshots/registrasi.png`
+> Registrasi
 
-![Hash password](screenshots/hash-password.png)
+<img width="940" height="58" alt="image" src="https://github.com/user-attachments/assets/f71df608-ab14-40f1-a638-bb374a218ca7" />
 
-> **[HASIL SCREENSHOT]** Kolom password_hash di database - `screenshots/hash-password.png`
+> Kolom password_hash di database
 
-![Login](screenshots/login.png)
+<img width="651" height="359" alt="image" src="https://github.com/user-attachments/assets/3e61ea5d-1a3d-47e4-bdd8-b4378ea9487d" />
 
-> **[HASIL SCREENSHOT]** Login - `screenshots/login.png`
+> Login
 
-![Dashboard](screenshots/dashboard.png)
+<img width="634" height="406" alt="image" src="https://github.com/user-attachments/assets/e15bd5ac-576d-43a9-baa3-ff8e35a78d48" />
 
-> **[HASIL SCREENSHOT]** Dashboard setelah login - `screenshots/dashboard.png`
+Dashboard setelah login
 
-![Logout](screenshots/logout.png)
+<img width="681" height="399" alt="image" src="https://github.com/user-attachments/assets/35002c96-9b5b-438c-ab6b-4c065edc4d72" />
 
-> **[HASIL SCREENSHOT]** Logout - `screenshots/logout.png`
+> Logout
 
-![Akses tanpa login](screenshots/tanpa-login.png)
+<img width="704" height="306" alt="image" src="https://github.com/user-attachments/assets/753638d9-8620-4377-a3cc-a068efb3cb5f" />
 
-> **[HASIL SCREENSHOT]** Akses dashboard tanpa login dialihkan ke login - `screenshots/tanpa-login.png`
+> Akses dashboard tanpa login dialihkan ke login
 
-![Role user 403](screenshots/role-403.png)
+<img width="659" height="101" alt="image" src="https://github.com/user-attachments/assets/ac7945a6-415c-491f-aea6-51437cbf4eee" />
 
-> **[HASIL SCREENSHOT]** Role user mengakses admin/kelola (403) - `screenshots/role-403.png`
+> Role user mengakses admin/kelola (403)
 
-![Role admin](screenshots/role-admin.png)
+<img width="665" height="422" alt="image" src="https://github.com/user-attachments/assets/64d3240e-c847-492e-9e15-49e3500d8c80" />
 
-> **[HASIL SCREENSHOT]** Role admin mengakses admin/kelola - `screenshots/role-admin.png`
+> Role admin mengakses admin/kelola
 
 ## Troubleshooting Singkat
 
