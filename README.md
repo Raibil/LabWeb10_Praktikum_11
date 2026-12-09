@@ -1,5 +1,15 @@
 # Lab10Web - Praktikum 11: Autentikasi dan Manajemen Sesi PHP
 
+
+| Gejala                          | Pemeriksaan                                                         |
+|---------------------------------|---------------------------------------------------------------------|
+| `Class "Database" not found`    | Periksa `require_once` di `index.php` dan isi `class/Database.php`  |
+| `Headers already sent`          | `session_start()` harus paling awal di `index.php`; cek spasi/BOM   |
+| Login selalu gagal              | Periksa kolom `password_hash` dan penggunaan `password_verify()`    |
+| 404 / Not Found dari Apache     | Periksa `mod_rewrite`, `AllowOverride All`, dan `RewriteBase`       |
+| 404 pada route baru             | Pastikan route terdaftar di `$routes` dan nama file benar           |
+| 403 untuk semua akun            | Periksa nilai `role` pada tabel `users`; login ulang setelah diubah |
+
 Praktikum 11 melanjutkan base project Praktikum 10 (PHP OOP dan Framework Modular).
 Fitur registrasi, login, logout, session, dan hak akses (role) ditambahkan ke
 kerangka aplikasi yang sudah memiliki class library, front controller, routing
